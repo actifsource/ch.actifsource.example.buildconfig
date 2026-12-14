@@ -24,6 +24,10 @@ public class ClassA extends DynamicResource implements IClassA {
     super(IClassA.TYPE_ID);
   }
   
+  public ClassA(ch.actifsource.core.Resource resource) {
+    super(resource, IClassA.TYPE_ID);
+  }
+  
   public ClassA(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IClassA.TYPE_ID);
   }
@@ -61,4 +65,4 @@ public class ClassA extends DynamicResource implements IClassA {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,927f51be-e2d9-11eb-933c-a3621d8934e4,hOi0TVcnXeroSOzS7+ls1SBindQ=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,927f51be-e2d9-11eb-933c-a3621d8934e4,XfxX5mjonboGhzV890yPAPeTXGI=] */
